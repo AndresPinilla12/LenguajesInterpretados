@@ -32,10 +32,3 @@ python -m pycodestyle --max-line-length=79 main.py modulos pruebas
 
 Resultados previos de Google Colab (Tarea 4, 4000 lecturas, tres repeticiones de `time.perf_counter()`): original 1.375435 ms; optimizado 0.200467 ms; reducción 85.43 %; aceleración 6.86 veces. Son tiempos transcurridos de aquella ejecución, no mediciones nuevas ni tiempos exclusivos de CPU. El cuaderno incluido reproduce el procedimiento, sin salidas precargadas. El límite de recursión se elevó temporalmente para medir el algoritmo original. No se requiere para la versión iterativa.
 
-## Documentación
-
-- `documentacion/articulo_borrador.md`: borrador del artículo técnico y limitaciones.
-- `optimizacion/medicion_rendimiento.ipynb`: cuaderno de la práctica anterior.
-- `pruebas/`: pruebas funcionales automatizadas.
-
-Para uso académico. No utilizar esta simulación como controlador físico de planta.
